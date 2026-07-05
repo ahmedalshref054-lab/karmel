@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karmel Natural Hair Care | متجر كرميل</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-gray-800 antialiased">
+
+    <header class="bg-white shadow-xs py-3 sticky top-0 z-50 border-b border-gray-100">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <img src="logo.jpg" alt="Karmel Logo" class="h-12 w-auto object-contain">
+            </div>
+            <span class="text-sm bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full font-medium border border-emerald-100">العناية الطبيعية بالشعر</span>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 max-w-6xl">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl md:text-4xl font-bold text-emerald-950 mb-3">أسرار الطبيعة لشعر صحي، طويل ولامع</h2>
+            <p class="text-gray-600 max-w-xl mx-auto text-sm md:text-base">اكتشفي مجموعتنا الفاخرة من المستخلصات الطبيعية 100% المستوحاة من الوصفات التراثية الأصيلة.</p>
+        </div>
+
+        <section class="mb-12">
+            <h3 class="text-xl font-bold text-emerald-900 mb-6 border-r-4 border-emerald-600 pr-3">المنتجات الأساسية</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-start">
+                
+                <div class="bg-white rounded-2xl p-4 shadow-xs border border-gray-100 flex flex-col justify-between transition-all hover:shadow-md min-h-[480px]">
+                    <div>
+                        <div class="relative bg-gray-50 rounded-xl overflow-hidden aspect-[3/4] mb-4">
+                            <img src="msh.jpg" alt="مشاط للشعر" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-900 mb-1">المشاط الأحمر الأصلي</h4>
+                        <p class="text-xs text-gray-500 font-semibold mb-3 leading-relaxed">"سرّ النساء العربيات منذ القدم للحصول على شعر صحي وطويل ولامع!"</p>
+                        
+                        <details class="text-xs text-gray-600 cursor-pointer group block w-full overflow-hidden mb-2">
+                            <summary class="font-semibold text-emerald-700 list-none flex items-center gap-1 focus:outline-none bg-emerald-50/50 p-2 rounded-lg justify-between select-none">
+                                <span>عرض الفوائد والتفاصيل كاملة</span>
+                                <span class="transition-transform duration-200 group-open:rotate-180 text-sm">↓</span>
+                            </summary>
+                            <div class="mt-2 space-y-2 text-gray-600 border-t border-emerald-100 pt-2 bg-gray-50/50 p-2 rounded-b-lg block">
+                                <p class="font-bold text-emerald-900">تعريف المنتج:</p>
+                                <p>خليط طبيعي ومميز يتكون من مجموعة من الأعشاب العطرية والطبيعية المستخلصة بعناية مثل المحلب، الخزامى، الريحان، السدر، القرنفل، والزعفران الأصلي.</p>
+                                <p class="font-bold text-emerald-900">أهم الفوائد المتكاملة:</p>
+                                <ul class="list-disc pr-4 space-y-1">
+                                    <li>يساهم بفعالية عالية في تغذية بصيلات الشعر من الجذور وتنشيط فروة الرأس لزيادة الطول والكثافة بشكل ملحوظ.</li>
+                                    <li>يساعد في تنظيف الفروة تماماً وتقليل الحكة والتخلص من القشرة، ويمنح الشعر رائحة عطرية طبيعية تدوم لأيام.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                    
+                    <div class="mt-auto pt-3 border-t border-gray-50">
+                        <div class="mb-3">
+                            <label class="block text-xs text-gray-500 mb-1 font-semibold">اختر الحجم المعروض:</label>
+                            <select id="size-select-1" onchange="handleSizeChange(1)" class="w-full bg-gray-50 border border-gray-200 rounded-lg p-1.5 text-xs focus:outline-none focus:border-emerald-600">
+                                <option value="ربع كيلو">ربع كيلو (150 ج.م)</option>
+                                <option value="نصف كيلو">نصف كيلو (280 ج.م)</option>
+                            </select>
+                        </div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="text-xs text-gray-400">السعر</span>
+                            <span id="price-display-1" class="font-bold text-emerald-800 text-lg">150 ج.م</span>
+                        </div>
+                        <div id="controls-container-1">
+                            <button onclick="triggerAddToCart(1)" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2 px-4 rounded-xl text-sm transition-all cursor-pointer text-center">
+                                إضافة هذا المنتج إلى الفاتورة
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-4 shadow-xs border border-gray-100 flex flex-col justify-between transition-all hover:shadow-md min-h-[480px]">
+                    <div>
+                        <div class="relative bg-gray-50 rounded-xl overflow-hidden aspect-[3/4] mb-4">
+                            <img src="mat.jpg" alt="مطحون السدر" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-900 mb-1">مطحون السدر الطبيعي</h4>
+                        <p class="text-xs text-gray-500 font-semibold mb-3 leading-relaxed">"عشبة طبيعية نادرة 100%، نقية تماماً ومناسبة لكافة أنواع الشعر المختلفة."</p>
+                        
+                        <details class="text-xs text-gray-600 cursor-pointer group block w-full overflow-hidden mb-2">
+                            <summary class="font-semibold text-emerald-700 list-none flex items-center gap-1 focus:outline-none bg-emerald-50/50 p-2 rounded-lg justify-between select-none">
+                                <span>عرض الفوائد والتفاصيل كاملة</span>
+                                <span class="transition-transform duration-200 group-open:rotate-180 text-sm">↓</span>
+                            </summary>
+                            <div class="mt-2 space-y-2 text-gray-600 border-t border-emerald-100 pt-2 bg-gray-50/50 p-2 rounded-b-lg block">
+                                <p class="font-bold text-emerald-900">الفوائد المتكاملة لفروة الرأس:</p>
+                                <ul class="list-disc pr-4 space-y-1">
+                                    <li>يعمل كمطهر ومنظف طبيعي فائق الفعالية لإزالة الدهون الزائدة والترسبات الضارة من مسام فروة الرأس دون إتلاف خصلات الشعر.</li>
+                                    <li>يقضي تماماً على القشرة المزمنة، يهدئ تهيج الفروة، ويقوي جذور الشعر الضعيفة مما يقلل معدل التساقط اليومي بنسبة كبيرة وبأمان تام.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                    
+                    <div class="mt-auto pt-3 border-t border-gray-50">
+                        <div class="mb-3">
+                            <label class="block text-xs text-gray-500 mb-1 font-semibold">اختر الحجم المعروض:</label>
+                            <select id="size-select-2" onchange="handleSizeChange(2)" class="w-full bg-gray-50 border border-gray-200 rounded-lg p-1.5 text-xs focus:outline-none focus:border-emerald-600">
+                                <option value="ربع كيلو">ربع كيلو (140 ج.م)</option>
+                                <option value="نصف كيلو">نصف كيلو (260 ج.م)</option>
+                            </select>
+                        </div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="text-xs text-gray-400">السعر</span>
+                            <span id="price-display-2" class="font-bold text-emerald-800 text-lg">140 ج.م</span>
+                        </div>
+                        <div id="controls-container-2">
+                            <button onclick="triggerAddToCart(2)" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2 px-4 rounded-xl text-sm transition-all cursor-pointer text-center">
+                                إضافة هذا المنتج إلى الفاتورة
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-4 shadow-xs border border-gray-100 flex flex-col justify-between transition-all hover:shadow-md min-h-[480px]">
+                    <div>
+                        <div class="relative bg-gray-50 rounded-xl overflow-hidden aspect-[3/4] mb-4">
+                            <img src="nawa.jpg" alt="نواة التمر" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-900 mb-1">مطحون نواة التمر</h4>
+                        <p class="text-xs text-gray-500 font-semibold mb-3 leading-relaxed">"منتج نقي ومحمص باحترافية، يملأ الفراغات ويمنح الشعر الخفيف كثافة وقوة."</p>
+                        
+                        <details class="text-xs text-gray-600 cursor-pointer group block w-full overflow-hidden mb-2">
+                            <summary class="font-semibold text-emerald-700 list-none flex items-center gap-1 focus:outline-none bg-emerald-50/50 p-2 rounded-lg justify-between select-none">
+                                <span>عرض الفوائد والتفاصيل كاملة</span>
+                                <span class="transition-transform duration-200 group-open:rotate-180 text-sm">↓</span>
+                            </summary>
+                            <div class="mt-2 space-y-2 text-gray-600 border-t border-emerald-100 pt-2 bg-gray-50/50 p-2 rounded-b-lg block">
+                                <p class="bg-amber-50 text-amber-900 p-2 rounded font-semibold">حسب الوصفات التراثية، يساهم في تغذية الفراغات وتحفيز البصيلات الخاملة بصورة ممتازة وسريعة!</p>
+                                <p class="font-bold text-emerald-900">أبرز الخصائص والفوائد:</p>
+                                <ul class="list-disc pr-4 space-y-1">
+                                    <li>يحتوي على معادن وفيتامينات أساسية تقوي خصلة الشعر من الداخل وتكافح تقصف الأطراف وجفافها.</li>
+                                    <li>غني جداً بمضادات الأكسدة الطبيعية التي تحافظ على حيوية ولون الشعر الطبيعي وتؤخر ظهور علامات الشيب المبكر.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                    
+                    <div class="mt-auto pt-3 border-t border-gray-50">
+                        <div class="mb-3">
+                            <label class="block text-xs text-gray-500 mb-1 font-semibold">اختر الحجم المعروض:</label>
+                            <select id="size-select-3" onchange="handleSizeChange(3)" class="w-full bg-gray-50 border border-gray-200 rounded-lg p-1.5 text-xs focus:outline-none focus:border-emerald-600">
+                                <option value="ربع كيلو">ربع كيلو (160 ج.م)</option>
+                                <option value="نصف كيلو">نصف كيلو (300 ج.م)</option>
+                            </select>
+                        </div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="text-xs text-gray-400">السعر</span>
+                            <span id="price-display-3" class="font-bold text-emerald-800 text-lg">160 ج.م</span>
+                        </div>
+                        <div id="controls-container-3">
+                            <button onclick="triggerAddToCart(3)" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2 px-4 rounded-xl text-sm transition-all cursor-pointer text-center">
+                                إضافة هذا المنتج إلى الفاتورة
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-4 shadow-xs border border-gray-100 flex flex-col justify-between transition-all hover:shadow-md min-h-[480px]">
+                    <div>
+                        <div class="relative bg-gray-50 rounded-xl overflow-hidden aspect-[3/4] mb-4">
+                            <img src="hena.jpg" alt="حناء بيور" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-900 mb-1">حناء بيور نقية</h4>
+                        <p class="text-xs text-gray-500 font-semibold mb-3 leading-relaxed">"البديل الطبيعي والآمن بنسبة 100% لجميع أنواع الصبغات والكريمات الكيميائية الضارة."</p>
+                        
+                        <details class="text-xs text-gray-600 cursor-pointer group block w-full overflow-hidden mb-2">
+                            <summary class="font-semibold text-emerald-700 list-none flex items-center gap-1 focus:outline-none bg-emerald-50/50 p-2 rounded-lg justify-between select-none">
+                                <span>عرض الفوائد والتفاصيل كاملة</span>
+                                <span class="transition-transform duration-200 group-open:rotate-180 text-sm">↓</span>
+                            </summary>
+                            <div class="mt-2 space-y-2 text-gray-600 border-t border-emerald-100 pt-2 bg-gray-50/50 p-2 rounded-b-lg block">
+                                <p class="font-bold text-emerald-900">فوائد استثنائية للحناء البيور:</p>
+                                <ul class="list-disc pr-4 space-y-1">
+                                    <li><b>تحفيز النمو المكثف:</b> تمد البصيلات بالمغذيات التراثية الأساسية لوقف التساقط الفوري وزيادة سماكة ومرونة الشعر.</li>
+                                    <li><b>تطهير وتوازن الفروة:</b> تمتلك خصائص طبيعية مضادة للبكتيريا والالتهابات، مما يمنع تكوّن الفطريات والقشرة تماماً.</li>
+                                    <li><b>تغطية فاخرة ولون طبيعي:</b> تصبغ خصلات الشيب بلون غني وثابت ومشرق يعزز لمعان ونعومة الشعر من أول استخدام.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                    
+                    <div class="mt-auto pt-3 border-t border-gray-50">
+                        <div class="mb-3">
+                            <label class="block text-xs text-gray-500 mb-1 font-semibold">اختر الحجم المعروض:</label>
+                            <select id="size-select-4" onchange="handleSizeChange(4)" class="w-full bg-gray-50 border border-gray-200 rounded-lg p-1.5 text-xs focus:outline-none focus:border-emerald-600">
+                                <option value="ربع كيلو">ربع كيلو (130 ج.م)</option>
+                                <option value="نصف كيلو">نصف كيلو (240 ج.م)</option>
+                            </select>
+                        </div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="text-xs text-gray-400">السعر</span>
+                            <span id="price-display-4" class="font-bold text-emerald-800 text-lg">130 ج.م</span>
+                        </div>
+                        <div id="controls-container-4">
+                            <button onclick="triggerAddToCart(4)" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2 px-4 rounded-xl text-sm transition-all cursor-pointer text-center">
+                                إضافة هذا المنتج إلى الفاتورة
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="mb-12">
+            <h3 class="text-xl font-bold text-emerald-900 mb-6 border-r-4 border-amber-500 pr-3">عروض حصرية لفترة محدودة 🔥</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <div class="bg-amber-50/60 rounded-2xl p-5 border border-amber-200 shadow-xs flex flex-col sm:flex-row gap-5 items-center justify-between transition-all hover:shadow-md">
+                    <div class="w-full sm:w-1/3 aspect-square max-w-[150px] bg-white rounded-xl overflow-hidden shadow-xs">
+                        <img src="bk2.jpg" alt="بكج كرميل المتكامل" class="w-full h-full object-cover">
+                    </div>
+                    <div class="w-full sm:w-2/3 flex flex-col justify-between h-full">
+                        <div>
+                            <span class="bg-amber-500 text-white text-xs font-bold px-2 py-0.5 rounded-sm">الأكثر مبيعاً ⭐</span>
+                            <h4 class="font-bold text-xl text-amber-950 mt-1 mb-2">بكج كرميل المتكامل للعناية الملكية</h4>
+                            <p class="text-sm text-amber-900 leading-relaxed mb-3">"تحتوي الباقة على المنتجات الأربعة الأساسية كاملة لضمان كورس متكامل، ويأتي معها سيروم كرميل المغذي المكثف مجاناً بالكامل كهدية ترحيبية!"</p>
+                        </div>
+                        <div class="flex justify-between items-center pt-2 border-t border-amber-200/60 gap-4">
+                            <div>
+                                <span class="text-xs text-gray-400 line-through block">630 ج.م</span>
+                                <span class="font-bold text-amber-700 text-xl">490 ج.م</span>
+                            </div>
+                            <div id="controls-container-5" class="flex-1 max-w-[200px]">
+                                <button onclick="triggerAddToCart(5)" class="w-full bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold py-2 px-3 rounded-xl transition-all cursor-pointer text-center">
+                                    إضافة العرض إلى الفاتورة
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-orange-50/60 rounded-2xl p-5 border border-orange-200 shadow-xs flex flex-col sm:flex-row gap-5 items-center justify-between transition-all hover:shadow-md">
+                    <div class="w-full sm:w-1/3 aspect-square max-w-[150px] bg-white rounded-xl overflow-hidden shadow-xs">
+                        <img src="bk1.jpg" alt="ثنائي التكثيف والتطويل" class="w-full h-full object-cover">
+                    </div>
+                    <div class="w-full sm:w-2/3 flex flex-col justify-between h-full">
+                        <div>
+                            <span class="bg-orange-500 text-white text-xs font-bold px-2 py-0.5 rounded-sm">عرض خاص ⏳</span>
+                            <h4 class="font-bold text-xl text-orange-950 mt-1 mb-2">ثنائي التكثيف والتطويل التراثي</h4>
+                            <p class="text-sm text-orange-900 leading-relaxed mb-3">"المزيج التراثي الأسرع لتطويل الشعر وتطهير مسام الفروة! يجمع هذا العرض الثنائي بين المشاط الأحمر الأصلي وبودرة سدر الفروة النقية بسعر مخفض."</p>
+                        </div>
+                        <div class="flex justify-between items-center pt-2 border-t border-orange-200/60 gap-4">
+                            <div>
+                                <span class="text-xs text-gray-400 line-through block">290 ج.م</span>
+                                <span class="font-bold text-orange-700 text-xl">240 ج.م</span>
+                            </div>
+                            <div id="controls-container-6" class="flex-1 max-w-[200px]">
+                                <button onclick="triggerAddToCart(6)" class="w-full bg-orange-600 hover:bg-orange-700 text-white text-xs font-bold py-2 px-3 rounded-xl transition-all cursor-pointer text-center">
+                                    إضافة العرض إلى الفاتورة
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start pt-6 border-t border-gray-200" id="checkout-section">
+            
+            <div class="bg-white rounded-2xl p-5 md:p-6 shadow-xs border border-gray-100 lg:col-span-5">
+                
+                <div class="mb-6 bg-amber-50/50 border border-amber-200 rounded-xl p-3">
+                    <details class="group cursor-pointer">
+                        <summary class="font-bold text-sm text-amber-900 list-none flex justify-between items-center focus:outline-none select-none">
+                            <span class="flex items-center gap-2">🔄 سياسة الاستبدال والاسترجاع</span>
+                            <span class="transition-transform group-open:rotate-180 text-xs">↓</span>
+                        </summary>
+                        <div class="mt-2 text-xs text-amber-800 leading-relaxed border-t border-amber-200/60 pt-2 space-y-1">
+                            <p>• في حال قرر العميل عدم استلام أو رفض المنتج عند وصول المندوب، يتم تحمل **مصاريف الشحن فقط وهي 50 جنية**.</p>
+                            <p>• التوصيل مجاني تماماً عند إتمام الشراء واستلام الطلب بالكامل.</p>
+                        </div>
+                    </details>
+                </div>
+
+                <h3 class="text-lg font-bold text-gray-900 mb-4 pb-2 border-b border-gray-100">بيانات الشحن والتسليم</h3>
+                <form onsubmit="handleSubmit(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-600 mb-1">الاسم بالكامل</label>
+                        <input type="text" id="client-name" required placeholder="مثال: أسماء أحمد" class="w-full border border-gray-200 rounded-xl p-2.5 text-sm focus:outline-none focus:border-emerald-600 focus:ring-1 focus:ring-emerald-600 transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-600 mb-1">رقم الهاتف (واتساب)</label>
+                        <input type="tel" id="client-phone" required placeholder="مثال: 01xxxxxxxxx" class="w-full border border-gray-200 rounded-xl p-2.5 text-sm focus:outline-none focus:border-emerald-600 focus:ring-1 focus:ring-emerald-600 transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-600 mb-1">المحافظة والعنوان بالتفصيل</label>
+                        <textarea id="client-address" required rows="3" placeholder="مثال: القاهرة - التجمع الخامس، عمارة رقم.." class="w-full border border-gray-200 rounded-xl p-2.5 text-sm focus:outline-none focus:border-emerald-600 focus:ring-1 focus:ring-emerald-600 transition-all"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-bold py-3 px-4 rounded-xl shadow-xs transition-colors cursor-pointer text-center mt-2">
+                        تأكيد الطلب وإرساله عبر الواتساب 🚀
+                    </button>
+                </form>
+            </div>
+
+            <div class="bg-white rounded-2xl p-5 md:p-6 shadow-xs border border-gray-100 lg:col-span-7">
+                <h3 class="text-lg font-bold text-gray-900 mb-4 pb-2 border-b border-gray-100 flex justify-between items-center">
+                    <span>معاينة الفاتورة المفصلة</span>
+                    <span id="cart-count" class="text-xs bg-emerald-50 text-emerald-700 px-2.5 py-0.5 rounded-full border border-emerald-100 font-bold">0 منتجات</span>
+                </h3>
+                
+                <div class="overflow-x-auto">
+                    <table class="w-full text-right text-sm">
+                        <thead>
+                            <tr class="text-gray-400 text-xs border-b border-gray-100">
+                                <th class="pb-3 font-semibold">المنتج / العرض</th>
+                                <th class="pb-3 font-semibold text-center">الحجم</th>
+                                <th class="pb-3 font-semibold text-center">السعر</th>
+                                <th class="pb-3 font-semibold text-center">الكمية</th>
+                                <th class="pb-3 font-semibold text-center">الإجمالي</th>
+                                <th class="pb-3 font-semibold text-center">حذف</th>
+                            </tr>
+                        </thead>
+                        <tbody id="invoice-items" class="divide-y divide-gray-50"></tbody>
+                    </table>
+                </div>
+
+                <div id="empty-cart-message" class="text-center py-10 text-gray-400 space-y-2">
+                    <p class="text-2xl">🛒</p>
+                    <p class="text-xs">الفاتورة فارغة حالياً. قومي باختيار وإضافة المنتجات أو العروض من الأعلى لتفعيل الفاتورة فوراً!</p>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-gray-100 space-y-2 text-sm">
+                    <div class="flex justify-between text-gray-500">
+                        <span>إجمالي المنتجات:</span>
+                        <span id="subtotal-price">0 ج.م</span>
+                    </div>
+                    <div class="flex justify-between text-gray-500">
+                        <span>مصاريف الشحن:</span>
+                        <span id="shipping-price">مجاني 🔥</span>
+                    </div>
+                    <div class="flex justify-between font-bold text-lg text-emerald-950 pt-2 border-t border-dashed border-gray-200">
+                        <span>الإجمالي النهائي للفاتورة:</span>
+                        <span id="total-price">0 ج.م</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="bg-gray-100 text-center py-6 mt-16 border-t border-gray-200 text-xs text-gray-400">
+        <p>&copy; 2026 جميع الحقوق محفوظة لمتجر Karmel Natural Hair Care.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
